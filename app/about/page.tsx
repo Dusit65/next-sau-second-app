@@ -1,9 +1,9 @@
 //rfc
 import React from 'react'
+import MYB from '../components/MyB'; //import MyB component
 
 export default function Page() {
     console.log("ABCDEF......");
-
 
   return (
     <div className='p-10'>
@@ -12,6 +12,10 @@ export default function Page() {
       </h1>
       <hr />
       <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veritatis obcaecati ipsum, quos a dolorum debitis minus modi. Harum dolorem nobis facilis! Eos aspernatur sunt architecto soluta, cum, odio aut alias reiciendis nihil cumque ipsum? Quas veritatis odit provident asperiores natus.</p>
+    <hr />
+    <MYB />
     </div>
+    
+    
   )
 }
